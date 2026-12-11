@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android Guard</string>
+    <string name="accessibility_service_description">Android Guard uses Accessibility Service only when you initiate optimization to assist with navigating to App Info and triggering Force Stop on background apps you choose. No personal data or screen content is collected or transmitted.</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Monitor</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_guard">Guard</string>
+
+    <!-- Dashboard -->
+    <string name="metric_cpu">CPU</string>
+    <string name="metric_ram">RAM</string>
+    <string name="metric_battery">Battery &amp; Thermal</string>
+    <string name="metric_storage">Internal Storage</string>
+    <string name="cpu_cores_label">%1$d Cores Active</string>
+    <string name="storage_usage_format">%1$s free of %2$s</string>
+    <string name="quick_boost_ram">Optimize RAM</string>
+    <string name="quick_clear_cache">Clear Cache</string>
+
+    <!-- Guard Service -->
+    <string name="guard_banner_title">Background Resource Guard</string>
+    <string name="guard_status_active">Active • Monitoring RAM &amp; Temp</string>
+    <string name="guard_status_paused">Paused • Tap to enable protection</string>
+    <string name="alert_channel_name">Critical Resource Alerts</string>
+    <string name="alert_channel_desc">High-priority alerts when RAM exceeds 85% or battery temperature is abnormally high</string>
+    <string name="alert_ram_title">High RAM Usage Alert (%1$d%%)</string>
+    <string name="alert_ram_body">System memory usage exceeded %1$d%%. Tap to optimize RAM and free background processes.</string>
+    <string name="alert_temp_title">High Battery Temperature (%1$.1f°C)</string>
+    <string name="alert_temp_body">Battery thermal level is abnormally high (above %2$.1f°C). Close heavy apps to cool down.</string>
+    <string name="alert_both_title">Critical System Alert</string>
+    <string name="alert_both_body">RAM at %1$d%% and battery at %2$.1f°C. Immediate optimization recommended.</string>
+    <string name="action_optimize_now">Optimize Now</string>
+
+    <!-- Schedule -->
+    <string name="schedule_title">Scheduled Tasks</string>
+    <string name="schedule_subtitle">Automate RAM &amp; cache optimization on your schedule</string>
+    <string name="add_schedule">Add Task</string>
+    <string name="no_schedules_empty">No scheduled tasks yet. Create one to run RAM or cache optimization automatically.</string>
+    <string name="save_task">Save Schedule</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Permissions & Guard -->
+    <string name="guard_title">Permissions &amp; Guard</string>
+    <string name="guard_subtitle">Control Background Guard, Accessibility Assist, and Alerts</string>
+    <string name="accessibility_card_title">Accessibility Process Control</string>
+    <string name="accessibility_disabled">Not Enabled</string>
+    <string name="open_accessibility_settings">Open Accessibility Settings</string>
+    <string name="notification_permission_title">Push Alert Permission</string>
+    <string name="notification_permission_grant">Grant Permission</string>
+    <string name="exact_alarm_title">Exact Schedule Timing</string>
+    <string name="open_alarm_settings">Allow Exact Alarms</string>
+    <string name="usage_access_permission_title">Usage Access Permission</string>
+    <string name="threshold_settings_title">Alert Thresholds</string>
+
+    <!-- Clear Cache Screen -->
+    <string name="clear_cache_title">Clear Cache</string>
+    <string name="clear_selected">CLEAR SELECTED</string>
+    <string name="sort_apps">SORT</string>
+    <string name="check_all">CHECK ALL</string>
+    <string name="uncheck_all">UNCHECK ALL</string>
+    <string name="usage_access_banner">Grant Usage Access to display exact cache sizes for all installed apps.</string>
+    <string name="grant_usage_access">Grant Access</string>
+    <string name="show_system_apps">Show System Apps</string>
+
+    <!-- Optimize RAM / Force Stop Screen -->
+    <string name="optimize_ram_title">Force Stop Apps</string>
+    <string name="force_stop_all">FORCE STOP</string>
+    <string name="ignore_list">IGNORE LIST</string>
+    <string name="ignore_list_title">Force Stop Ignore List</string>
+</resources>

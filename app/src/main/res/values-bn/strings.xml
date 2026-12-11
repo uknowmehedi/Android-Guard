@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android Guard</string>
+    <string name="accessibility_service_description">ব্যাকগ্রাউন্ড অ্যাপ ফোর্স-স্টপ করতে এবং প্রসেস নিয়ন্ত্রণে সহায়তা করার জন্য Android Guard অ্যাক্সেসিবিলিটি সার্ভিস ব্যবহার করে। কোনো ব্যক্তিগত তথ্য সংগ্রহ করা হয় না।</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">মনিটর</string>
+    <string name="nav_schedule">শিডিউল</string>
+    <string name="nav_guard">গার্ড</string>
+
+    <!-- Dashboard -->
+    <string name="metric_cpu">CPU</string>
+    <string name="metric_ram">RAM</string>
+    <string name="metric_battery">ব্যাটারি ও তাপমাত্রা</string>
+    <string name="metric_storage">ইন্টারনাল স্টোরেজ</string>
+    <string name="cpu_cores_label">%1$dটি কোর সক্রিয়</string>
+    <string name="storage_usage_format">%2$s এর মধ্যে %1$s ফ্রি</string>
+    <string name="quick_boost_ram">র‍্যাম অপ্টিমাইজ</string>
+    <string name="quick_clear_cache">ক্যাশ ক্লিয়ার</string>
+
+    <!-- Guard Service -->
+    <string name="guard_banner_title">ব্যাকগ্রাউন্ড রিসোর্স গার্ড</string>
+    <string name="guard_status_active">চালু • র‍্যাম ও তাপমাত্রা মনিটর হচ্ছে</string>
+    <string name="guard_status_paused">বন্ধ • সুরক্ষা চালু করতে ট্যাপ করুন</string>
+    <string name="alert_channel_name">জরুরি রিসোর্স সতর্কতা</string>
+    <string name="alert_channel_desc">র‍্যাম ৮৫%% ছাড়ালে বা ব্যাটারির তাপমাত্রা অতিরিক্ত হলে হাই-প্রায়োরিটি নোটিফিকেশন</string>
+    <string name="alert_ram_title">র‍্যাম ব্যবহার বেশি (%1$d%%)</string>
+    <string name="alert_ram_body">সিস্টেম র‍্যাম ব্যবহার %1$d%% ছাড়িয়েছে। ব্যাকগ্রাউন্ড প্রসেস বন্ধ করতে অপ্টিমাইজ করুন।</string>
+    <string name="alert_temp_title">ব্যাটারির তাপমাত্রা অতিরিক্ত (%1$.1f°C)</string>
+    <string name="alert_temp_body">ব্যাটারির তাপমাত্রা স্বাভাবিকের চেয়ে বেশি (%2$.1f°C+)। ভারী অ্যাপ বন্ধ করুন।</string>
+    <string name="alert_both_title">জরুরি সিস্টেম সতর্কতা</string>
+    <string name="alert_both_body">র‍্যাম %1$d%% এবং ব্যাটারির তাপমাত্রা %2$.1f°C। দ্রুত অপ্টিমাইজেশন প্রয়োজন।</string>
+    <string name="action_optimize_now">এখনই অপ্টিমাইজ করুন</string>
+
+    <!-- Schedule -->
+    <string name="schedule_title">শিডিউলেড টাস্ক</string>
+    <string name="schedule_subtitle">নির্দিষ্ট সময়ে স্বয়ংক্রিয় র‍্যাম বা ক্যাশ অপ্টিমাইজেশন সেট করুন</string>
+    <string name="add_schedule">টাস্ক যোগ করুন</string>
+    <string name="no_schedules_empty">কোনো শিডিউলেড টাস্ক নেই। স্বয়ংক্রিয় অপ্টিমাইজেশনের জন্য নতুন টাস্ক তৈরি করুন।</string>
+    <string name="save_task">শিডিউল সেভ করুন</string>
+    <string name="cancel">বাতিল</string>
+
+    <!-- Permissions & Guard -->
+    <string name="guard_title">পারমিশন ও গার্ড</string>
+    <string name="guard_subtitle">ব্যাকগ্রাউন্ড গার্ড, অ্যাক্সেসিবিলিটি এবং নোটিফিকেশন নিয়ন্ত্রণ করুন</string>
+    <string name="accessibility_card_title">অ্যাক্সেসিবিলিটি প্রসেস নিয়ন্ত্রণ</string>
+    <string name="accessibility_disabled">চালু নেই</string>
+    <string name="open_accessibility_settings">অ্যাক্সেসিবিলিটি সেটিংস খুলুন</string>
+    <string name="notification_permission_title">পুশ নোটিফিকেশন পারমিশন</string>
+    <string name="notification_permission_grant">পারমিশন দিন</string>
+    <string name="exact_alarm_title">সঠিক সময়ে শিডিউল চালানো</string>
+    <string name="open_alarm_settings">অ্যালার্ম পারমিশন দিন</string>
+    <string name="usage_access_permission_title">Usage Access পারমিশন</string>
+    <string name="threshold_settings_title">সতর্কতা সীমা (Thresholds)</string>
+
+    <!-- Clear Cache Screen -->
+    <string name="clear_cache_title">ক্যাশ ক্লিয়ার</string>
+    <string name="clear_selected">নির্বাচিত ক্লিয়ার করুন</string>
+    <string name="sort_apps">সাজান</string>
+    <string name="check_all">সব নির্বাচন</string>
+    <string name="uncheck_all">নির্বাচন সরান</string>
+    <string name="usage_access_banner">সব ইনস্টল করা অ্যাপের সঠিক ক্যাশ সাইজ দেখতে Usage Access অনুমতি দিন।</string>
+    <string name="grant_usage_access">অনুমতি দিন</string>
+    <string name="show_system_apps">সিস্টেম অ্যাপ দেখান</string>
+
+    <!-- Optimize RAM / Force Stop Screen -->
+    <string name="optimize_ram_title">ফোর্স স্টপ অ্যাপ</string>
+    <string name="force_stop_all">ফোর্স স্টপ</string>
+    <string name="ignore_list">ইগনোর লিস্ট</string>
+    <string name="ignore_list_title">ফোর্স স্টপ ইগনোর লিস্ট</string>
+</resources>

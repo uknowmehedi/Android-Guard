@@ -1,0 +1,6 @@
+{
+  "name": "Android Guard",
+  "description": "Real-time Android Guard system monitor, RAM and cache optimizer, scheduled automation, accessibility process control, and thermal/RAM guard service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
